@@ -57,17 +57,6 @@ document.querySelectorAll('.about, .projects, .contact').forEach(section => {
     observer.observe(section);
 });
 
-// Project click handler
-function openProject(project) {
-    const messages = {
-        'ecommerce': 'E-Commerce Platform: A comprehensive online store with user authentication, shopping cart, and payment processing.',
-        'dashboard': 'Analytics Dashboard: Real-time data visualization with interactive charts and filtering capabilities.',
-        'mobile': 'Mobile App Landing: Responsive landing page with smooth animations and optimized conversion flow.'
-    };
-    
-    alert(messages[project] || 'Project details coming soon!');
-}
-
 // Contact form handler
 function handleSubmit(event) {
     event.preventDefault();
